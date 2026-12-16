@@ -30,11 +30,11 @@ $products = [
         "color" => "text-purple-400"
     ],
     [
-        "name" => "Glitter Gaming Console",
+        "name" => "Eras Gaming Console",
         "category" => "Console",
         "price" => 32990,
         "stock" => 8,
-        "power" => "Turns every loading screen into sparkles",
+        "power" => "Turns every loading screen into different eras",
         "color" => "text-pink-400"
     ],
     [
