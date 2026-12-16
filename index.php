@@ -38,7 +38,7 @@ $products = [
         "color" => "text-pink-400"
     ],
     [
-        "name" => "Era Mouse",
+        "name" => "Era's Mouse",
         "category" => "Mouse",
         "price" => 2795,
         "stock" => 22,
